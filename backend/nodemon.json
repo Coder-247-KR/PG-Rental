@@ -1,0 +1,5 @@
+{
+  "watch": ["server.js", "models/", "routes/", "controllers/"],
+  "ignore": ["node_modules/"],
+  "exec": "node server.js"
+}
